@@ -21,7 +21,7 @@ PHOTO = {
     "02-indicators": (GREEN, "chemical-indicator-krci-161l-01.png", (0.50, 0.50), 880),
     "03-pcd":        (GREEN, "pcd-indicator-kit-03.png", (0.52, 0.62), 1300),
     "04-tapes":      (GREEN, "tape-krtp104.webp", (0.60, 0.45), 400),
-    "05-packaging":  (GREEN, "seal-check-krsl-101-02.png", (0.50, 0.50), 940),
+    "05-packaging":  (GREEN, "seal-check-krsl-101-dark-01.jpg", (0.50, 0.50), 1367),
     "06-tips":       (RED,   "bowie-dick-helix-strips-lab-01.png", (0.45, 0.50), 940),
 }
 
